@@ -1,0 +1,116 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources UP-TO-DATE
+> Task :classes
+> Task :resolveMainClassName
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-01-13T21:44:03.147+09:00  INFO 34024 --- [mro-test] [  restartedMain] com.mro.mrotest.MroTestApplication       : Starting MroTestApplication using Java 17.0.17 with PID 34024 (C:\Users\kh652\hcnc\koreanair-2026\source-v1\mro-test\build\classes\java\main started by kh652 in C:\Users\kh652\hcnc\koreanair-2026\source-v1\mro-test)
+2026-01-13T21:44:03.149+09:00 DEBUG 34024 --- [mro-test] [  restartedMain] com.mro.mrotest.MroTestApplication       : Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-01-13T21:44:03.150+09:00  INFO 34024 --- [mro-test] [  restartedMain] com.mro.mrotest.MroTestApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-01-13T21:44:03.201+09:00  INFO 34024 --- [mro-test] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-13T21:44:03.201+09:00  INFO 34024 --- [mro-test] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-13T21:44:04.558+09:00  INFO 34024 --- [mro-test] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-01-13T21:44:04.572+09:00  INFO 34024 --- [mro-test] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-13T21:44:04.572+09:00  INFO 34024 --- [mro-test] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-01-13T21:44:04.616+09:00  INFO 34024 --- [mro-test] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-13T21:44:04.617+09:00  INFO 34024 --- [mro-test] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1415 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+2026-01-13T21:44:05.049+09:00  WARN 34024 --- [mro-test] [  restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 6db3822c-7a28-428d-aa42-f6de36ae7790
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-13T21:44:05.059+09:00  INFO 34024 --- [mro-test] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-13T21:44:05.714+09:00  INFO 34024 --- [mro-test] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-13T21:44:05.763+09:00  INFO 34024 --- [mro-test] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-01-13T21:44:05.775+09:00  INFO 34024 --- [mro-test] [  restartedMain] com.mro.mrotest.MroTestApplication       : Started MroTestApplication in 3.123 seconds (process running for 3.544)
+2026-01-13T21:44:05.791+09:00  INFO 34024 --- [mro-test] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-13T21:44:05.965+09:00  INFO 34024 --- [mro-test] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@34dcd800
+2026-01-13T21:44:05.969+09:00  INFO 34024 --- [mro-test] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+Users in COMTNEMPLYRINFO: [{EMPLYR_ID=TEST1, USER_NM=?뚯뒪??, EMPLYR_STTUS_CODE=P}, {EMPLYR_ID=webmaster, USER_NM=?밸쭏?ㅽ꽣, EMPLYR_STTUS_CODE=P}]
+webmaster password update result. Rows affected: 1
+2026-01-13T21:45:21.578+09:00  INFO 34024 --- [mro-test] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-13T21:45:21.578+09:00  INFO 34024 --- [mro-test] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-13T21:45:21.579+09:00  INFO 34024 --- [mro-test] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d550394] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@245707146 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT EMPLYR_ID AS id , USER_NM AS name , PASSWORD AS password , IHIDNUM AS ihidNum , EMAIL_ADRES AS email , 'USR' AS userSe , ORGNZT_ID AS orgnztId , ESNTL_ID AS uniqId FROM COMTNEMPLYRINFO WHERE EMPLYR_ID = ? AND EMPLYR_STTUS_CODE = 'P'
+==> Parameters: admin@koreanair.comwebmaster(String)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d550394]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3789956f] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@961445358 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT EMPLYR_ID AS id , USER_NM AS name , PASSWORD AS password , IHIDNUM AS ihidNum , EMAIL_ADRES AS email , 'USR' AS userSe , ORGNZT_ID AS orgnztId , ESNTL_ID AS uniqId FROM COMTNEMPLYRINFO WHERE EMPLYR_ID = ? AND EMPLYR_STTUS_CODE = 'P'
+==> Parameters: webmaster(String)
+<==    Columns: id, name, password, ihidNum, email, userSe, orgnztId, uniqId
+<==        Row: webmaster, ?밸쭏?ㅽ꽣, $2a$10$45kQUwEkJhV2G.IovaXSju47IVVNytczSmPHgfotWY9IBV6Us9RYq, null, egovframesupport@gmail.com, USR, ORGNZT_0000000000000, USRCNFRM_99999999999
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3789956f]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1bb575e] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1877311626 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT ESNTL_ID as uniqId, 'USR03' as userTy, EMPLYR_ID as emplyrId, USER_NM as emplyrNm, EMAIL_ADRES as emailAdres, AREA_NO as areaNo, HOUSE_MIDDLE_TELNO as homemiddleTelno, HOUSE_END_TELNO as homeendTelno, MBTLNUM as moblphonNo, GROUP_ID as groupId, EMPLYR_STTUS_CODE as emplyrSttusCode, DATE_FORMAT(SBSCRB_DE, '%Y-%m-%d') as sbscrbDe FROM COMTNEMPLYRINFO WHERE 1=1 ORDER BY SBSCRB_DE DESC LIMIT ? OFFSET ?
+==> Parameters: 10(Integer), 0(Integer)
+<==    Columns: uniqId, userTy, emplyrId, emplyrNm, emailAdres, areaNo, homemiddleTelno, homeendTelno, moblphonNo, groupId, emplyrSttusCode, sbscrbDe
+<==        Row: USRCNFRM_00000000000, USR03, TEST1, ?뚯뒪??, egovframesupport@gmail.com, 02, 1566, 2059, 1566-2059, GROUP_00000000000000, P, 2026-01-12
+<==        Row: USRCNFRM_99999999999, USR03, webmaster, ?밸쭏?ㅽ꽣, egovframesupport@gmail.com, 02, 1566, 2059, 1566-2059, GROUP_00000000000000, P, 2026-01-12
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1bb575e]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@633a61e8] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@400648856 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT COUNT(1) FROM COMTNEMPLYRINFO WHERE 1=1
+==> Parameters: 
+<==    Columns: COUNT(1)
+<==        Row: 2
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@633a61e8]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1ad60fd8] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2133755259 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT ESNTL_ID as uniqId, 'USR03' as userTy, EMPLYR_ID as emplyrId, USER_NM as emplyrNm, EMAIL_ADRES as emailAdres, AREA_NO as areaNo, HOUSE_MIDDLE_TELNO as homemiddleTelno, HOUSE_END_TELNO as homeendTelno, MBTLNUM as moblphonNo, GROUP_ID as groupId, EMPLYR_STTUS_CODE as emplyrSttusCode, DATE_FORMAT(SBSCRB_DE, '%Y-%m-%d') as sbscrbDe FROM COMTNEMPLYRINFO WHERE 1=1 AND USER_NM LIKE CONCAT('%', ?, '%') ORDER BY SBSCRB_DE DESC LIMIT ? OFFSET ?
+==> Parameters: TEST1(String), 10(Integer), 0(Integer)
+<==      Total: 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1ad60fd8]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@64b36e0e] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@123424020 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT COUNT(1) FROM COMTNEMPLYRINFO WHERE 1=1 AND USER_NM LIKE CONCAT('%', ?, '%')
+==> Parameters: TEST1(String)
+<==    Columns: COUNT(1)
+<==        Row: 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@64b36e0e]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@15afd791] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@459811668 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT ESNTL_ID as uniqId, 'USR03' as userTy, EMPLYR_ID as emplyrId, USER_NM as emplyrNm, EMAIL_ADRES as emailAdres, AREA_NO as areaNo, HOUSE_MIDDLE_TELNO as homemiddleTelno, HOUSE_END_TELNO as homeendTelno, MBTLNUM as moblphonNo, GROUP_ID as groupId, EMPLYR_STTUS_CODE as emplyrSttusCode, DATE_FORMAT(SBSCRB_DE, '%Y-%m-%d') as sbscrbDe FROM COMTNEMPLYRINFO WHERE 1=1 AND EMPLYR_ID LIKE CONCAT('%', ?, '%') ORDER BY SBSCRB_DE DESC LIMIT ? OFFSET ?
+==> Parameters: TEST1(String), 10(Integer), 0(Integer)
+<==    Columns: uniqId, userTy, emplyrId, emplyrNm, emailAdres, areaNo, homemiddleTelno, homeendTelno, moblphonNo, groupId, emplyrSttusCode, sbscrbDe
+<==        Row: USRCNFRM_00000000000, USR03, TEST1, ?뚯뒪??, egovframesupport@gmail.com, 02, 1566, 2059, 1566-2059, GROUP_00000000000000, P, 2026-01-12
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@15afd791]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@312d76eb] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@981130784 wrapping org.mariadb.jdbc.Connection@34dcd800] will not be managed by Spring
+==>  Preparing: SELECT COUNT(1) FROM COMTNEMPLYRINFO WHERE 1=1 AND EMPLYR_ID LIKE CONCAT('%', ?, '%')
+==> Parameters: TEST1(String)
+<==    Columns: COUNT(1)
+<==        Row: 1
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@312d76eb]

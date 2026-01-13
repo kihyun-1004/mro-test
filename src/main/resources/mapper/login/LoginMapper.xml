@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" 
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mro.mrotest.api.login.mapper.LoginMapper">
+
+    <select id="actionLogin" resultType="com.mro.mrotest.api.login.model.LoginVO">
+        SELECT EMPLYR_ID AS id
+             , USER_NM AS name
+             , PASSWORD AS password
+             , IHIDNUM AS ihidNum
+             , EMAIL_ADRES AS email
+             , 'USR' AS userSe
+             , ORGNZT_ID AS orgnztId
+             , ESNTL_ID AS uniqId
+          FROM COMTNEMPLYRINFO
+         WHERE EMPLYR_ID = #{id}
+           AND EMPLYR_STTUS_CODE = 'P'
+    </select>
+
+</mapper>
